@@ -1,0 +1,32 @@
+[
+  {
+    "id": "doc_001",
+    "title": "Introduction to NLP",
+    "content": "Natural Language Processing (NLP) is a subfield of artificial intelligence that focuses on the interaction between computers and human language. It involves tasks such as text classification, named entity recognition, machine translation, sentiment analysis, and question answering. NLP pipelines typically include tokenization, stopword removal, stemming or lemmatization, and feature extraction.",
+    "category": "fundamentals"
+  },
+  {
+    "id": "doc_002",
+    "title": "Vector Embeddings",
+    "content": "Vector embeddings represent discrete objects such as words, sentences, or documents as continuous, dense vectors in a high-dimensional space. Semantically similar items are mapped to nearby points. Word2Vec learns embeddings by predicting context words. GloVe uses global co-occurrence statistics. Sentence-BERT (SBERT) fine-tunes BERT with a siamese network to produce semantically meaningful sentence embeddings.",
+    "category": "embeddings"
+  },
+  {
+    "id": "doc_003",
+    "title": "Information Retrieval",
+    "content": "Information retrieval (IR) is the process of finding relevant documents from a large collection in response to a user query. Classical IR uses TF-IDF and BM25 for sparse retrieval. Modern neural IR uses dense embeddings and approximate nearest-neighbour search. Hybrid retrieval combines both approaches for superior recall and precision across diverse query types.",
+    "category": "retrieval"
+  },
+  {
+    "id": "doc_004",
+    "title": "Large Language Models",
+    "content": "Large Language Models (LLMs) such as GPT-4, Llama 3, and Mistral are trained on massive text corpora using next-token prediction. They exhibit emergent capabilities including in-context learning, chain-of-thought reasoning, and instruction following. LLMs can be deployed locally via Ollama, which provides a REST API for model inference without cloud dependencies.",
+    "category": "llms"
+  },
+  {
+    "id": "doc_005",
+    "title": "Approximate Nearest Neighbour Search",
+    "content": "Exact nearest-neighbour search in high-dimensional vector spaces is computationally expensive (O(N*d)). Approximate nearest-neighbour (ANN) algorithms trade a small amount of accuracy for significant speedup. HNSW (Hierarchical Navigable Small World) builds a multi-layer graph and achieves sub-linear query time. FAISS (Facebook AI Similarity Search) provides GPU-accelerated ANN for billion-scale datasets.",
+    "category": "retrieval"
+  }
+]
